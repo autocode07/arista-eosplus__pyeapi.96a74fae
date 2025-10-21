@@ -327,7 +327,7 @@ def load_config(filename):
     Args:
         filename (str): The full path to the filename to load
     """
-    return config.load(filename)
+    config.load(filename)
 
 
 def config_for(name):
